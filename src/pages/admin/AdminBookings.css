@@ -1,0 +1,144 @@
+.bookings-page {
+  background: #fff;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Title */
+.bookings-page h1 {
+   margin-bottom: 20px;
+  font-size: 24px;
+  color: #2c3e50;
+}
+
+/* Search bar */
+.search-bar {
+  width: 100%;
+  padding: 10px 14px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.2s ease;
+}
+
+.search-bar:focus {
+  border-color: #1a73e8;
+  outline: none;
+  box-shadow: 0 0 4px rgba(26, 115, 232, 0.3);
+}
+
+/* Table container for responsiveness */
+.bookings-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.bookings-table th,
+.bookings-table td {
+  border: 1px solid #e0e0e0;
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.bookings-table th {
+  background: #853540;
+  color: white;
+  font-weight: 600;
+}
+
+.bookings-table tr:nth-child(even) {
+  background: #f7f9fc;
+}
+
+.bookings-table tr:hover {
+  background: #eef3fc;
+  transition: background 0.2s;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #853540;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: #491414;
+}
+
+/* Status dropdown */
+.status-select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 13px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.status-select:focus {
+  border-color: #1a73e8;
+  outline: none;
+}
+
+/* Loading + Error containers */
+.loading-container,
+.error-container {
+  padding: 20px;
+  text-align: center;
+}
+
+.retry-btn {
+  margin-top: 10px;
+  padding: 8px 14px;
+  background: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.retry-btn:hover {
+  background: #0c47a1;
+}
+
+/* ✅ Responsive design */
+@media (max-width: 900px) {
+  .bookings-page {
+    padding: 16px;
+  }
+
+  .bookings-table th,
+  .bookings-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+}
+
+@media (max-width: 700px) {
+  .bookings-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .bookings-page h1 {
+    font-size: 22px;
+  }
+
+  .search-bar {
+    font-size: 14px;
+  }
+}

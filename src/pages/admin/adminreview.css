@@ -1,0 +1,65 @@
+.admin-reviews {
+  padding: 20px;
+}
+
+.admin-reviews h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #333;
+}
+
+/* Wrapper for scroll on small screens */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 8px;
+}
+
+.reviews-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.reviews-table th,
+.reviews-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+  font-size: 14px;
+}
+
+.reviews-table th {
+  background-color: #853540;
+  color: #fff;
+  font-weight: bold;
+}
+
+.reviews-table tbody tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.reviews-table tbody tr:hover {
+  background-color: #f1f1f1;
+}
+
+.rating {
+  font-weight: bold;
+  color: #e1a344;
+}
+
+.no-data {
+  text-align: center;
+  padding: 20px;
+  font-style: italic;
+}
+
+.loading-container,
+.error-container {
+  padding: 20px;
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+}

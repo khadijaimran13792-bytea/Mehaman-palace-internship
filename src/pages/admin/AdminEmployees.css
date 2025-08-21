@@ -1,0 +1,129 @@
+.admin-employees {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.admin-employees h1 {
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #2c3e50;
+}
+
+/* Add Employee Form */
+.add-employee-form {
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.add-employee-form h3 {
+  grid-column: 1 / -1;
+  margin: 0 0 10px;
+  font-size: 18px;
+  color: #34495e;
+}
+
+.add-employee-form input {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.2s;
+}
+
+.add-employee-form input:focus {
+  border-color: goldenrod;
+  outline: none;
+}
+
+.add-employee-form .btn {
+  grid-column: 1 / -1;
+  background: goldenrod;
+  border: none;
+  padding: 10px 16px;
+  color: white;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.add-employee-form .btn:hover {
+  background: #b68b22;
+}
+
+/* Employees Table */
+.employees-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.employees-table th,
+.employees-table td {
+  padding: 12px 15px;
+   border: 1px solid #ddd;
+  text-align: left;
+}
+
+.employees-table th {
+  background: #853540;
+  color: white;
+  font-size: 14px;
+  text-transform: uppercase;
+}
+
+.employees-table tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.employees-table button {
+  padding: 6px 12px;
+  background: #853540;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.employees-table button:hover {
+ background-color: #491414;
+}
+
+/* Loading & Error */
+.loading-container,
+.error-container {
+  text-align: center;
+  padding: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .add-employee-form {
+    grid-template-columns: 1fr;
+  }
+
+  .employees-table th,
+  .employees-table td {
+    font-size: 13px;
+    padding: 10px;
+  }
+
+  .employees-table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+}

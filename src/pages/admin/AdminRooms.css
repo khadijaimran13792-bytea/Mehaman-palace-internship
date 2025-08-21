@@ -1,0 +1,129 @@
+/* ===== Admin Rooms Container ===== */
+.admin-rooms {
+    padding: 24px;
+    background: #f9fafb;
+    min-height: 100vh;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.admin-rooms h1 {
+    font-size: 26px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+/* ===== Add Room Form ===== */
+.add-room-form {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.add-room-form h3 {
+    margin-top: 0;
+    font-size: 20px;
+    font-weight: 500;
+    color: #374151;
+}
+
+/* Inputs */
+.add-room-form input,
+.add-room-form select,
+.add-room-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.add-room-form input:focus,
+.add-room-form select:focus,
+.add-room-form textarea:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* ===== Buttons ===== */
+.btn {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn.primary {
+    background: goldenrod;
+    color: #fff;
+}
+
+.btn.delete {
+    background: #853540;
+    color: #fff;
+}
+
+.btn.delete:hover {
+    background-color: #491414;
+}
+
+/* ===== Rooms Table ===== */
+.rooms-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+
+.rooms-table th,
+.rooms-table td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 15px;
+    border: 1px solid #ddd;
+}
+
+.rooms-table th {
+    background: #853540;
+    color: white;
+    font-weight: 600;
+}
+
+.rooms-table tbody tr:hover {
+    background: #f9fafb;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    .rooms-table {
+        font-size: 14px;
+    }
+
+    .add-room-form {
+        padding: 15px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}

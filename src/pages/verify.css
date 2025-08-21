@@ -1,0 +1,98 @@
+/* Hero Section */
+.verify-hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1505691938895-1758d7feb511?ixlib=rb-4.0.3&auto=format&fit=crop&w=1170&q=80');
+  background-size: cover;
+  background-position: center;
+  height: 50vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.verify-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Layout */
+.verify-page .section {
+  padding: 3rem 1rem;
+}
+
+.verify-message {
+  background: white;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+  border: 3px solid goldenrod;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  max-width: 600px;
+  margin: 0 auto;
+  animation: fadeIn 0.6s ease;
+}
+
+.verify-message h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #853540;
+}
+
+.verify-message p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+/* Success / Failed states */
+.verify-message.success {
+  border-color: #28a745;
+}
+
+.verify-message.failed {
+  border-color: #dc3545;
+}
+
+.verify-message.success h2 {
+  color: #28a745;
+}
+
+.verify-message.failed h2 {
+  color: #dc3545;
+}
+
+/* Button */
+.verify-message .btn {
+  display: inline-block;
+  background: #853540;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.verify-message .btn:hover {
+  background: goldenrod;
+  color: #fff;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .verify-hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .verify-message {
+    padding: 1.5rem;
+  }
+}
